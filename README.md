@@ -10,7 +10,7 @@ Trang tải: **https://huyenlac3d.vercel.app**
 |---|---|
 | Windows 10/11 (64-bit) | [MacAnhKiem-windows.exe](https://github.com/tvphu213/mac-anh-kiem-ban-cai/releases/latest/download/MacAnhKiem-windows.exe) |
 | Android (điện thoại 64-bit) | [MacAnhKiem-android.apk](https://github.com/tvphu213/mac-anh-kiem-ban-cai/releases/latest/download/MacAnhKiem-android.apk) |
-| Linux (64-bit) | [MacAnhKiem-linux.x86_64](https://github.com/tvphu213/mac-anh-kiem-ban-cai/releases/latest/download/MacAnhKiem-linux.x86_64) |
+| Linux (64-bit) | [MacAnhKiem-linux.tar.gz](https://github.com/tvphu213/mac-anh-kiem-ban-cai/releases/latest/download/MacAnhKiem-linux.tar.gz) |
 
 Các bản trước: xem mục [Releases](https://github.com/tvphu213/mac-anh-kiem-ban-cai/releases).
 
@@ -20,7 +20,7 @@ Các bản trước: xem mục [Releases](https://github.com/tvphu213/mac-anh-ki
 
 **Android.** Tải file `.apk`, mở nó trong mục Tải xuống. Điện thoại sẽ hỏi có cho phép cài ứng dụng từ nguồn này không: bật cho trình duyệt rồi bấm Cài đặt. Bản mới cài đè lên bản cũ, không mất tiến trình.
 
-**Linux.** Tải file, cho phép chạy (`chmod +x MacAnhKiem-linux.x86_64`) rồi mở.
+**Linux.** Tải file `.tar.gz`, bấm chuột phải → Giải nén (Extract), rồi bấm đúp vào `MacAnhKiem.x86_64` trong thư mục vừa giải nén. Nếu vẫn không mở: chuột phải vào file → Properties → bật "Executable as Program".
 
 ## Kiểm tra file
 
